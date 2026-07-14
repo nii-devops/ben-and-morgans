@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ben & Morgan | Networking, CCTV, Software & Starlink Experts</title>
+<meta name="description" content="Ben & Morgan delivers professional home & office networking, CCTV installation, custom software development, and Starlink installation & subscription services. Chat with us on WhatsApp today.">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1e">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ben & Morgan | Networking, CCTV, Software & Starlink Experts">
+<meta property="og:description" content="Professional home & office networking, CCTV installation, custom software development, and Starlink installation & subscription.">
+<meta property="og:image" content="images/starlink-2.jpg">
+
+<!-- Security: restrict resource origins to same-origin only (defense in depth). -->
+<!-- frame-ancestors, X-Frame-Options and HSTS are set via real HTTP headers (see _headers / netlify.toml / vercel.json / .htaccess) since browsers ignore them in a <meta> tag. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Skip link for accessibility -->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header-bg" aria-hidden="true"></div>
+  <div class="container header-inner">
+    <a href="#home" class="brand" aria-label="Ben & Morgan home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="34" height="34">
+          <rect x="1" y="1" width="46" height="46" rx="12" fill="url(#gradLogo)"/>
+          <path d="M14 30 L14 20 L24 12 L34 20 L34 30" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="26" r="3" fill="#fff"/>
+          <defs>
+            <linearGradient id="gradLogo" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#06b6d4"/>
+              <stop offset="1" stop-color="#2563eb"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="brand-text">Ben <span class="amp">&amp;</span> Morgan</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#why-us" class="nav-link">Why Us</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 2.5v2.5M12 19v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2.5 12h2.5M19 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4 8.5 8.5 0 1020 14.5z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div class="header-actions">
+      <a href="https://wa.me/233554279975?text=Hello%20Ben%20%26%20Morgan!%20I%27d%20like%20to%20enquire%20about%20your%20services." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.35.66 4.54 1.8 6.41L4 29l7.77-1.75a11.9 11.9 0 0 0 4.24.78h.01c6.63 0 12.01-5.38 12.01-12.02C28.03 8.38 22.65 3 16.01 3zm0 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.61 1.04 1.06-4.49-.24-.37a9.78 9.78 0 0 1-1.5-5.37c0-5.42 4.41-9.83 9.85-9.83 2.63 0 5.1 1.03 6.96 2.89a9.77 9.77 0 0 1 2.88 6.94c0 5.43-4.41 9.84-9.98 9.79zm5.4-7.35c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.76.96-.93 1.16-.17.2-.34.22-.63.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.34.45-.51.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.66-1.6-.91-2.19-.24-.57-.48-.5-.66-.5-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.47 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.71 2-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.57-.35z"/></svg>
+        <span>WhatsApp Us</span>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-media" aria-hidden="true">
+      <img src="images/starlink-2.jpg" alt="" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">Networking &bull; CCTV &bull; Software &bull; Starlink</p>
+      <h1 class="reveal">Smarter Connections. <span class="text-gradient">Safer Spaces.</span> Stronger Business.</h1>
+      <p class="hero-sub reveal">Ben &amp; Morgan designs and installs rock-solid networks, keeps your property watched around the clock, builds the software that runs your business, and gets you online anywhere with Starlink &mdash; all backed by one dependable local team.</p>
+      <div class="hero-cta reveal">
+        <a href="https://wa.me/233554279975?text=Hello%20Ben%20%26%20Morgan!%20I%27d%20like%20a%20free%20quote." class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.35.66 4.54 1.8 6.41L4 29l7.77-1.75a11.9 11.9 0 0 0 4.24.78h.01c6.63 0 12.01-5.38 12.01-12.02C28.03 8.38 22.65 3 16.01 3zm0 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.61 1.04 1.06-4.49-.24-.37a9.78 9.78 0 0 1-1.5-5.37c0-5.42 4.41-9.83 9.85-9.83 2.63 0 5.1 1.03 6.96 2.89a9.77 9.77 0 0 1 2.88 6.94c0 5.43-4.41 9.84-9.98 9.79z"/></svg>
+          <span>Get a Free Quote</span>
+        </a>
+        <a href="#services" class="btn btn-outline btn-lg">Explore Services</a>
+      </div>
+      <dl class="hero-stats reveal">
+        <div><dt>10+</dt><dd>Years Combined Experience</dd></div>
+        <div><dt>500+</dt><dd>Installations Completed</dd></div>
+        <div><dt>24/7</dt><dd>Support &amp; Monitoring</dd></div>
+        <div><dt>100%</dt><dd>Satisfaction Focused</dd></div>
+      </dl>
+    </div>
+    <a href="#services" class="scroll-cue" aria-label="Scroll to services">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ TRUST BAR ============ -->
+  <section class="trust-bar">
+    <div class="container trust-bar-inner">
+      <p>Trusted for reliable installs and rapid response &mdash; homes, offices, shops &amp; enterprises</p>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">What We Do</p>
+        <h2>Complete Technology Solutions, Under One Roof</h2>
+        <p class="section-sub">From the cable in your wall to the software on your screen, we design, install, and support the systems your home or business depends on.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <div class="service-card-media">
+            <img src="images/networking.jpg" alt="Structured network cabling plugged into a switch" loading="lazy">
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 18h16M4 14h10M4 10h16M4 6h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Home &amp; Office Networking</h3>
+            <p>Structured cabling, Wi-Fi design, router &amp; switch configuration, and network troubleshooting for fast, stable connections everywhere in your space.</p>
+            <a href="https://wa.me/233554279975?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20networking%20services." class="service-link" target="_blank" rel="noopener noreferrer">Ask about Networking &rarr;</a>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card-media">
+            <img src="images/cctv-2.jpg" alt="CCTV security camera mounted on an exterior wall" loading="lazy">
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 8l8-3 8 3v6c0 4-3.5 6.5-8 8-4.5-1.5-8-4-8-8V8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="11" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
+            </span>
+            <h3>CCTV Installation</h3>
+            <p>HD &amp; smart surveillance systems with remote viewing on your phone, night vision, motion alerts, and secure storage for total peace of mind.</p>
+            <a href="https://wa.me/233554279975?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20CCTV%20installation." class="service-link" target="_blank" rel="noopener noreferrer">Ask about CCTV &rarr;</a>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card-media">
+            <img src="images/software-dev.jpg" alt="Software developer working on code across two screens" loading="lazy">
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 9l-4 3.5L8 16M16 9l4 3.5L16 16M13.5 6l-3 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Software Development</h3>
+            <p>Custom websites, business applications, and automation tools built to fit how you actually work &mdash; secure, scalable, and easy to maintain.</p>
+            <a href="https://wa.me/233554279975?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20software%20development." class="service-link" target="_blank" rel="noopener noreferrer">Ask about Software &rarr;</a>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card-media">
+            <img src="images/starlink-1.jpg" alt="Starlink satellite dish mounted outdoors" loading="lazy">
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 14l6 6M13 5l6 6-9 9-6-6 9-9zM4 20l3-3M17 4l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Starlink Installation &amp; Subscription</h3>
+            <p>Site survey, professional mounting &amp; alignment, activation, and ongoing subscription management &mdash; get high-speed internet anywhere.</p>
+            <a href="https://wa.me/233554279975?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Starlink%20installation." class="service-link" target="_blank" rel="noopener noreferrer">Ask about Starlink &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-media reveal">
+        <img src="images/cctv-1.jpg" alt="Pair of professionally installed CCTV cameras on a building facade" loading="lazy">
+        <div class="about-media-badge">
+          <strong>10+</strong>
+          <span>Years Combined Team Experience</span>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <p class="eyebrow">About Ben &amp; Morgan</p>
+        <h2>Local Experts in Connectivity, Security &amp; Custom Software</h2>
+        <p>Ben &amp; Morgan was built on a simple idea: technology should make your home or business safer, faster, and easier to run &mdash; not more complicated. We bring together certified network engineers, CCTV installers, software developers, and Starlink specialists into one team you can call on for anything.</p>
+        <p>Whether you need a single Wi-Fi access point sorted out or a full security and connectivity overhaul for a new office, we plan the job properly, install it right the first time, and stay reachable long after the install is done.</p>
+        <ul class="check-list">
+          <li>Certified, experienced technicians</li>
+          <li>Transparent pricing, no hidden costs</li>
+          <li>Fast response &amp; after-install support</li>
+          <li>Solutions for homes, offices &amp; enterprises</li>
+        </ul>
+        <a href="https://wa.me/233554279975?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20Ben%20%26%20Morgan." class="btn btn-primary" target="_blank" rel="noopener noreferrer">Talk to Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">How We Work</p>
+        <h2>From First Message to Finished Install</h2>
+      </div>
+      <ol class="process-grid">
+        <li class="process-step reveal">
+          <span class="process-num">01</span>
+          <h3>Consult</h3>
+          <p>Message us on WhatsApp or send an enquiry. We discuss your needs and, where useful, arrange a site visit.</p>
+        </li>
+        <li class="process-step reveal">
+          <span class="process-num">02</span>
+          <h3>Plan &amp; Quote</h3>
+          <p>You get a clear, itemised quote and a proposed plan &mdash; no surprises, no jargon.</p>
+        </li>
+        <li class="process-step reveal">
+          <span class="process-num">03</span>
+          <h3>Install</h3>
+          <p>Our technicians handle the setup cleanly and safely, testing everything before we call it done.</p>
+        </li>
+        <li class="process-step reveal">
+          <span class="process-num">04</span>
+          <h3>Support</h3>
+          <p>We stay on call for maintenance, upgrades, and questions long after installation day.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ WHY US ============ -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-head reveal light">
+        <p class="eyebrow">Why Choose Us</p>
+        <h2>Built for Reliability. Backed by Real People.</h2>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Certified &amp; Insured</h3>
+          <p>Trained technicians who follow proper safety and installation standards on every job.</p>
+        </div>
+        <div class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          <h3>Fast Response</h3>
+          <p>Quick replies on WhatsApp and prompt scheduling &mdash; we know downtime costs you money.</p>
+        </div>
+        <div class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <h3>24/7 Monitoring Options</h3>
+          <p>Remote CCTV viewing and network alerts so you always know the status of your property.</p>
+        </div>
+        <div class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12l3-8h12l3 8-9 9-9-9z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          <h3>Fair, Transparent Pricing</h3>
+          <p>Clear itemised quotes before any work begins &mdash; you'll never be surprised by the bill.</p>
+        </div>
+        <div class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6a5.5 5.5 0 019.5 6c-2.5 4.5-9.5 9-9.5 9z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          <h3>Genuine Care</h3>
+          <p>We treat your home and business like our own &mdash; tidy work, honest advice, no upselling.</p>
+        </div>
+        <div class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 20h8M12 16v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <h3>One Team, Every Need</h3>
+          <p>Networking, security, software and Starlink &mdash; one point of contact for it all.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Work</p>
+        <h2>A Look at What We Install &amp; Build</h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item reveal" data-full="images/starlink-2.jpg" data-caption="Starlink dish installed and aligned on-site">
+          <img src="images/starlink-2.jpg" alt="Starlink dish mounted on a rooftop bracket" loading="lazy">
+        </button>
+        <button class="gallery-item reveal" data-full="images/cctv-1.jpg" data-caption="Dual CCTV camera installation on a commercial building">
+          <img src="images/cctv-1.jpg" alt="Two CCTV cameras mounted on a building exterior" loading="lazy">
+        </button>
+        <button class="gallery-item reveal" data-full="images/networking.jpg" data-caption="Structured cabling terminated into a network switch">
+          <img src="images/networking.jpg" alt="Blue network cables plugged into a switch" loading="lazy">
+        </button>
+        <button class="gallery-item reveal" data-full="images/software-dev.jpg" data-caption="Custom software development in progress">
+          <img src="images/software-dev.jpg" alt="Developer writing code on a laptop" loading="lazy">
+        </button>
+        <button class="gallery-item reveal" data-full="images/starlink-1.jpg" data-caption="Compact Starlink terminal mounted outdoors">
+          <img src="images/starlink-1.jpg" alt="Starlink satellite dish on an outdoor mount" loading="lazy">
+        </button>
+        <button class="gallery-item reveal" data-full="images/cctv-2.jpg" data-caption="Discreet CCTV placement for full coverage">
+          <img src="images/cctv-2.jpg" alt="Single CCTV camera mounted on a metal wall panel" loading="lazy">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Client Feedback</p>
+        <h2>What Clients Say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <figure class="testimonial-card reveal">
+          <blockquote>&ldquo;Our office Wi-Fi used to drop every other hour. Ben &amp; Morgan rewired everything and it's been rock solid since. Quick, tidy, professional.&rdquo;</blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">A</span>
+            <span><strong>Ama O.</strong><br>Retail Business Owner</span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial-card reveal">
+          <blockquote>&ldquo;They installed CCTV around our compound and set up remote viewing on our phones in one afternoon. Great communication throughout.&rdquo;</blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">K</span>
+            <span><strong>Kwesi A.</strong><br>Homeowner</span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial-card reveal">
+          <blockquote>&ldquo;Starlink install was fast and the signal has been excellent even during rainy season. Highly recommend this team.&rdquo;</blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">N</span>
+            <span><strong>Nana Y.</strong><br>Remote Worker</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BANNER ============ -->
+  <section class="cta-banner">
+    <div class="container cta-banner-inner reveal">
+      <h2>Ready to Get Connected &amp; Secured?</h2>
+      <p>Tell us what you need and we'll respond fast &mdash; usually within minutes on WhatsApp.</p>
+      <a href="https://wa.me/233554279975?text=Hello%20Ben%20%26%20Morgan!%20I%27d%20like%20a%20free%20quote." class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.35.66 4.54 1.8 6.41L4 29l7.77-1.75a11.9 11.9 0 0 0 4.24.78h.01c6.63 0 12.01-5.38 12.01-12.02C28.03 8.38 22.65 3 16.01 3zm0 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.61 1.04 1.06-4.49-.24-.37a9.78 9.78 0 0 1-1.5-5.37c0-5.42 4.41-9.83 9.85-9.83 2.63 0 5.1 1.03 6.96 2.89a9.77 9.77 0 0 1 2.88 6.94c0 5.43-4.41 9.84-9.98 9.79z"/></svg>
+        <span>Chat With Us on WhatsApp</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Get In Touch</p>
+        <h2>Let's Talk About Your Project</h2>
+        <p class="section-sub">Reach us directly on WhatsApp for the fastest response, or send a message using the form and we'll get back to you shortly.</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.35.66 4.54 1.8 6.41L4 29l7.77-1.75a11.9 11.9 0 0 0 4.24.78h.01c6.63 0 12.01-5.38 12.01-12.02C28.03 8.38 22.65 3 16.01 3z" fill="currentColor"/></svg></span>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <a href="https://wa.me/233554279975" target="_blank" rel="noopener noreferrer">+233 55 427 9975</a>
+            </div>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="2"/></svg></span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:info@benandmorgan.com">info@benandmorgan.com</a>
+            </div>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6a5.5 5.5 0 019.5 6c-2.5 4.5-9.5 9-9.5 9z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2"/></svg></span>
+            <div>
+              <strong>Service Area</strong>
+              <span>Serving homes &amp; businesses across Ghana</span>
+            </div>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2"/></svg></span>
+            <div>
+              <strong>Hours</strong>
+              <span>Mon &ndash; Sat: 8:00am &ndash; 6:00pm</span>
+            </div>
+          </li>
+        </ul>
+
+        <a href="https://wa.me/233554279975?text=Hello%20Ben%20%26%20Morgan!%20I%27d%20like%20a%20free%20quote." class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.35.66 4.54 1.8 6.41L4 29l7.77-1.75a11.9 11.9 0 0 0 4.24.78h.01c6.63 0 12.01-5.38 12.01-12.02C28.03 8.38 22.65 3 16.01 3zm0 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.61 1.04 1.06-4.49-.24-.37a9.78 9.78 0 0 1-1.5-5.37c0-5.42 4.41-9.83 9.85-9.83 2.63 0 5.1 1.03 6.96 2.89a9.77 9.77 0 0 1 2.88 6.94c0 5.43-4.41 9.84-9.98 9.79z"/></svg>
+          <span>Message Us on WhatsApp</span>
+        </a>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <h3>Send an Enquiry</h3>
+
+        <!-- Honeypot field: hidden from real users, bots often fill it. Server should reject if filled. -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="website">Website</label>
+          <input type="text" id="website" name="website" autocomplete="off" tabindex="-1">
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" maxlength="80" autocomplete="name" required>
+            <span class="field-error" id="err-name"></span>
+          </div>
+          <div class="form-field">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" maxlength="20" autocomplete="tel" required>
+            <span class="field-error" id="err-phone"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" maxlength="120" autocomplete="email" required>
+            <span class="field-error" id="err-email"></span>
+          </div>
+          <div class="form-field">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option value="Networking">Home &amp; Office Networking</option>
+              <option value="CCTV">CCTV Installation</option>
+              <option value="Software">Software Development</option>
+              <option value="Starlink">Starlink Installation &amp; Subscription</option>
+              <option value="Other">Something Else</option>
+            </select>
+            <span class="field-error" id="err-service"></span>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" maxlength="1000" required></textarea>
+          <span class="field-error" id="err-message"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+          <span>Send via WhatsApp</span>
+        </button>
+        <p class="form-note" id="formNote" role="status" aria-live="polite">We'll open WhatsApp with your details pre-filled so you can send it directly &mdash; nothing is stored without your action.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="30" height="30">
+            <rect x="1" y="1" width="46" height="46" rx="12" fill="url(#gradLogo2)"/>
+            <path d="M14 30 L14 20 L24 12 L34 20 L34 30" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="24" cy="26" r="3" fill="#fff"/>
+            <defs>
+              <linearGradient id="gradLogo2" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#06b6d4"/>
+                <stop offset="1" stop-color="#2563eb"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Ben <span class="amp">&amp;</span> Morgan</span>
+      </a>
+      <p>Networking, CCTV, software development and Starlink installation &mdash; one trusted team for homes and businesses.</p>
+      <div class="social-row">
+        <a href="https://wa.me/233554279975" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="social-btn">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.35.66 4.54 1.8 6.41L4 29l7.77-1.75a11.9 11.9 0 0 0 4.24.78h.01c6.63 0 12.01-5.38 12.01-12.02C28.03 8.38 22.65 3 16.01 3z"/></svg>
+        </a>
+        <a href="mailto:info@benandmorgan.com" aria-label="Email us" class="social-btn">
+          <svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Home &amp; Office Networking</a></li>
+        <li><a href="#services">CCTV Installation</a></li>
+        <li><a href="#services">Software Development</a></li>
+        <li><a href="#services">Starlink Installation</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#gallery">Our Work</a></li>
+        <li><a href="#why-us">Why Choose Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="https://wa.me/233554279975" target="_blank" rel="noopener noreferrer">+233 55 427 9975</a></li>
+        <li><a href="mailto:info@benandmorgan.com">info@benandmorgan.com</a></li>
+        <li>Serving all of Ghana</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> Ben &amp; Morgan. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button -->
+<a href="https://wa.me/233554279975?text=Hello%20Ben%20%26%20Morgan!%20I%27d%20like%20to%20enquire%20about%20your%20services." class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.35.66 4.54 1.8 6.41L4 29l7.77-1.75a11.9 11.9 0 0 0 4.24.78h.01c6.63 0 12.01-5.38 12.01-12.02C28.03 8.38 22.65 3 16.01 3zm0 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.61 1.04 1.06-4.49-.24-.37a9.78 9.78 0 0 1-1.5-5.37c0-5.42 4.41-9.83 9.85-9.83 2.63 0 5.1 1.03 6.96 2.89a9.77 9.77 0 0 1 2.88 6.94c0 5.43-4.41 9.84-9.98 9.79z"/></svg>
+</a>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+  <figure>
+    <img id="lightboxImg" src="" alt="">
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
